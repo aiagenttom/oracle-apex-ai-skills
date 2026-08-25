@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MicLive</string>
+    <string name="notification_channel_name">Live-Übertragung</string>
+    <string name="notification_channel_description">Zeigt an, dass das Mikrofon live übertragen wird.</string>
+    <string name="notification_title">Mikrofon ist live</string>
+    <string name="notification_stop">Stoppen</string>
+</resources>
